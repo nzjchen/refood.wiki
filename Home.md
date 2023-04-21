@@ -5,9 +5,9 @@
 
 # Team guide
 ## Links and references
-- [Design Decisions](/Design-Decisions)
-- [Wireframes](/Wireframes-Designs)
-- [Spikes](/Spikes)
+- [Design Decisions](https://github.com/nzjchen/refood/wiki/Design-Decisions)
+- [Wireframes](/Wireframes-Designs) // broken link
+- [Spikes](/Spikes) // broken link
 
 ## Coding conventions
 - [Java](https://google.github.io/styleguide/javaguide.html) (4 spaces indentation instead of 2)
@@ -37,19 +37,17 @@ Strikes and breach of rules can be overruled by the team if the offender in ques
 Before checking that a user story passes, we finally check if they by manual testing each Acceptance Criteria of a user story, using the checklist below.
 
 ## Manual tests archive
-[Where manual tests log lives](/Manual-tests-archive)
+[Where manual tests log lives](/Manual-tests-archive) // broken link
 
 # Manual testing procedure
 Before checking that a user story passes, we finally check if they by manual testing each Acceptance Criteria of a user story, using the checklist below. [Step format](https://github.com/nzjchen/refood/files/11291623/Manual.testing.procedure.pdf)
 
 [Testing example](https://github.com/nzjchen/refood/files/11291624/Example.testing.pdf)
 
-
-
 # Reviewing tasks
 When you are assigned to review a feature branch, ensure all of the following criteria are met before merging.
 
-- Manual test pass: Test against relevant parts of ACs and make sure to cover Blue sky scenario, Boundary, and exceptional scenario. Also make sure to test the UX/UI of the feature, and how well it works in mobile/tablet view. [Please make sure to log your tests here](/Manual-tests-archive)
+- Manual test pass: Test against relevant parts of ACs and make sure to cover Blue sky scenario, Boundary, and exceptional scenario. Also make sure to test the UX/UI of the feature, and how well it works in mobile/tablet view. [Please make sure to log your tests here](/Manual-tests-archive) // broken link
 
 - It has been tested: Ensure there are good test coverage, by both unit tests and acceptance tests. (jUnit/jest and Cucumber) Additionally, test the quality of the tests and ensure each test is atomic and the tests cover all possible scenarios (Blue sky, boundary, exceptional)
 
@@ -66,7 +64,7 @@ When you are assigned to review a feature branch, ensure all of the following cr
 master).
 - All tasks are in Done column on Jira and have been reviewed by a team member
 - All ACs are passing
-- Manual tests completed and documented on team wiki [here](/Manual-tests-archive)
+- Manual tests completed and documented on team wiki [here](/Manual-tests-archive) // broken link
 - Cucumber tests are written for appropriate ACs
 - Code must follow coding conventions listed in Wiki
 - Design must follow our UI guidelines (not added yet)
