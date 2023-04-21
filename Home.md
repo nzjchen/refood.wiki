@@ -1,4 +1,3 @@
-# Home
 ![refood logo](https://user-images.githubusercontent.com/25401837/233521098-bd4a2f5d-eaa5-4d9f-bec1-8f4350591ee6.png)
 
 # User manual
